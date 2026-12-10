@@ -538,8 +538,6 @@ function stepEntry(delta) {
   const target = idx + delta;
   if (target >= 0 && target < currentFiltered.length) {
     selectEntry(currentFiltered[target].id);
-    const activeEl = document.querySelector(`.entry-item[data-id="${currentFiltered[target].id}"]`);
-    if (activeEl) activeEl.scrollIntoView({ block: 'nearest' });
   }
 }
 
