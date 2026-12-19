@@ -16,4 +16,4 @@ ockfeld-method/
 
 ## License
 
-© 2026 The Ockfeld Method. All rights reserved.
+© 2026 Också Stewart (ockfeld). All rights reserved.
