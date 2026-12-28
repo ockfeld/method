@@ -31,6 +31,7 @@ The website organizes **29 core modules** across sequential phases and thematic 
 ### Operational Phases
 - **Phase 1: Inputs** — Foundational materials and initial archive data.
 - **Phase 2: Crisis Logs** — Sequential documentation and system logs.
+- **Phase 3: The Systematic Manifestos** — Core manifestos and systematic directives.
 
 ### Module Categories
 | Category | Designation | Description |
