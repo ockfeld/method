@@ -43,9 +43,9 @@ The website organizes **29 core modules** across sequential phases and thematic 
 
 ### Linked Systems
 The footer provides direct routing to companion properties:
-- `KOMPLEX [PUBLIC]`
-- `KOMP.SYSTEM [PRIVATE]`
-- `ÖMMA STJÄRNA`
+- [`KOMPLEX [PUBLIC]`](https://ockfeld.github.io/komplex/)
+- [`KOMP.SYSTEM [PRIVATE]`](https://ockfeld.github.io/komp.system/)
+- [`ÖMMA STJÄRNA`](https://ockfeld.github.io/omma/)
 
 ---
 
@@ -59,7 +59,6 @@ ockfeld-method/
 │   └── MS-Gothic.woff2     # Custom web font
 └── README.md               # Project documentation
 ```
-
 
 ---
 
